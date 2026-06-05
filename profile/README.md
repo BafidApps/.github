@@ -1,4 +1,4 @@
-## Bafid FZE
+## Bafid
 
 Software development company based in UAE.
 
